@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "em4prototypetool"
+version = "3.1.0"
+name = "EM4 Prototype Tool"
+tagline = "Create and edit Emergency 4 prototypes (.e4p) and their lights"
+maintainer = "losiii"
+type = "add-on"
+
+tags = ["Import-Export", "Lighting", "Game Engine"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 losiii",
+]
+
+[permissions]
+files = "Read and write Emergency 4 game, mod and prototype files"

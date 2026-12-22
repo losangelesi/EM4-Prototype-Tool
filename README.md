@@ -4,7 +4,7 @@ Create and edit **Emergency 4** prototypes (`.e4p`) and vehicle lights in Blende
 
 By **losiii** and **Chris07**.
 
-📖 **[User guide](docs/GUIDE.md)** · 🛠️ **[EM4 editor guide](docs/EM4_Editor_Guide.md)** · 📝 **[Changelog](CHANGELOG.md)**
+📖 **[User guide](GUIDE.md)** · 🛠️ **[EM4 editor guide](EM4_Editor_Guide.md)** · 📝 **[Changelog](CHANGELOG.md)**
 
 ## Features
 
